@@ -20,6 +20,6 @@
 > User navigates to the form which allows them to submit a booking
 * GET /marina/:_marinaId_/bookings
 > A user can view their current bookings.
-* GET /profile/:id/bookings
+* GET /user/:id/bookings
 > A user can delete their booking.
 * DELETE /bookings/:_bookingId_
