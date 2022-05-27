@@ -19,8 +19,6 @@
 * Google Maps
 * Marina Search
 
-## FullStack Hosting
-Heroku is our cloud PAAS (platform as a service).
 
 
 
