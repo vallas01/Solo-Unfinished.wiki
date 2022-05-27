@@ -8,7 +8,7 @@
 * Users can add(CREATE) a marina.
 * Users can view(READ) marinas.
 * Users can UPDATE a marina cost per night.
-* Users can view(READ) marinas.
+* Users can DELETE marinas.
 
 ## Bookings with 3/4 CRUD
 * Users can make(CREATE) a booking
