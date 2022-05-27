@@ -1,5 +1,8 @@
 ## Users
 * Users can sign up, log in and log out.
+* Users can use a demo login id.
+* Logged in users will be directed to the home page and also have a signout button available.
+* Logged out users will also be directed to the home page but will have a login button and signup button available.
 
 ## Marinas(Spots) with full CRUD
 * Users can add a marina.
