@@ -10,16 +10,16 @@
 > Upon a user logging in or signing up, they are directed to the home page, which displays all of the currently available spots for stay.
 * GET /marinas
 > A user can view a selected marina.
-* GET /marinas/:marinaId
+* GET /marinas/:_marinaId_
 > A user can post their marina.
 * POST /marinas/new
 > A user who has posted a spot available for stay can delete that marina.
-* DELETE /marinas/:marinaId
+* DELETE /marinas/:_marinaId_
 
 ## Bookings
 > User navigates to the form which allows them to submit a booking
-* GET /marina/:marinaId/bookings
+* GET /marina/:_marinaId_/bookings
 > A user can view their current bookings.
 * GET /profile/:id/bookings
 > A user can delete their booking.
-* DELETE /bookings/:bookingId
+* DELETE /bookings/:_bookingId_
